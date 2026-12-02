@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-glasses",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wearable AI assistant add-on for Minecraft Bedrock Edition",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "bash tools/build.sh"
+  },
+  "devDependencies": {
+    "@minecraft/server": "2.1.0"
+  }
+}

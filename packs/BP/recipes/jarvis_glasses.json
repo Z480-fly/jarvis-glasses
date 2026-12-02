@@ -1,0 +1,15 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "jarvis:jarvis_glasses" },
+    "tags": ["crafting_table"],
+    "pattern": ["I I", "GRG"],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "G": { "item": "minecraft:glass_pane" },
+      "R": { "item": "minecraft:redstone" }
+    },
+    "unlock": [{ "item": "minecraft:redstone" }],
+    "result": { "item": "jarvis:jarvis_glasses" }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "jarvis:jarvis_glasses",
+      "menu_category": { "category": "equipment", "group": "minecraft:itemGroup.name.helmet" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "jarvis_glasses" } },
+      "minecraft:display_name": { "value": "item.jarvis:jarvis_glasses.name" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": { "slot": "slot.armor.head", "protection": 1 },
+      "minecraft:durability": { "max_durability": 300 }
+    }
+  }
+}

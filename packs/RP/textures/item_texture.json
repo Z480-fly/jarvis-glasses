@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "jarvis",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "jarvis_glasses": { "textures": "textures/items/jarvis_glasses" },
+    "jarvis_orbital_designator": { "textures": "textures/items/orbital_designator" }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Jarvis Glasses RP",
+    "description": "Textures and names for Jarvis Glasses.",
+    "uuid": "0cd0799f-c70e-43eb-8db5-30fe34954578",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a7e377f0-310e-4c94-808f-d6e39b89b3c1",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6d0ec589-8d95-4764-988f-45dda275c3ee",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

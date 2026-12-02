@@ -89,3 +89,34 @@ Very early stage. This repo currently holds the vision and will grow into the ac
 - Tony Stark’s glasses (Iron Man / MCU)
 - Existing Bedrock AI companion experiments
 - The Echo AI project (earlier companion work)
+
+---
+
+## Orbital Strike Cannon
+
+The first working feature: a satellite cannon you aim through the glasses.
+
+**Items**
+| Item | ID | Recipe |
+|---|---|---|
+| Jarvis Glasses (head slot) | `jarvis:jarvis_glasses` | `I _ I` / `G R G` (iron ingot, glass pane, redstone) |
+| Orbital Strike Designator | `jarvis:orbital_designator` | `_ E _` / `T R T` / `_ I _` (eye of ender, TNT, redstone block, iron ingot) |
+
+**Survival use.** Wear the glasses, hold the designator, look at a block up to 256 blocks away and press use. Jarvis locks the target and a shrinking ring and guide beam appear on the ground. Players near the target get an "INBOUND" warning, and you see a charge bar and a 3-2-1 countdown. After 4 seconds a beam hits: lightning, a power-8 blast, then a ring of six smaller blasts. The cannon then takes 30 seconds to recharge. It refuses to fire on targets within 10 blocks of you ("danger close").
+
+**Operator command** (cheats on):
+```
+/jarvis:orbital                 # strike where you're looking
+/jarvis:orbital ~ ~ ~20         # strike a location
+/jarvis:orbital 100 64 -200 16  # custom power (max 16)
+```
+The command skips the cooldown and works from command blocks.
+
+All tuning (power, radius, charge time, cooldown, block damage, fire) is in `packs/BP/scripts/config.js`.
+
+### Developing
+```
+npm install       # @minecraft/server typings (2.1.0, Minecraft 1.21.100+)
+npm test          # geometry + pack validation
+npm run build     # -> dist/jarvis-glasses.mcaddon
+```
